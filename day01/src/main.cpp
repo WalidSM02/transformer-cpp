@@ -1,10 +1,8 @@
 #include<iostream>
 #include<string>
 
-using namespace std;
-
 int main(){
-    string name = "Walid";
-    cout << "Hello, " << name << "! Your coding journey starts from now." << "!" << endl;
+    std::string name = "Walid";
+    std::cout << "Hello, " << name << "! Your coding journey starts from now."<< std::endl;
     return 0; 
 }
